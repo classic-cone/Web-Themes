@@ -189,3 +189,56 @@ body {
     }
     
 }
+
+.game-detail-title {
+
+        font-family: 'Source Sans Pro';
+    font-style: normal;
+    font-weight: 300;
+}
+
+.game-description-label {
+    font-size: 0px;
+}
+
+.game-description-label::After {
+    Content: "Description";
+    font-size: 0.6875rem;
+}
+
+.btn-play {
+        -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    color: #fff;
+    cursor: pointer;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: middle;
+    background-color: #02b757;
+    border: none;
+    border-radius: 5px;
+    height: auto;
+    padding: 20px;
+    padding-left: 385px;
+    padding-right: 385px;
+    font-size: 0px;
+    font-weight: 500;
+    line-height: 100%;
+    display: inline-block;
+}
+
+.btn-play::After {
+    font-size: 20px;
+    Content: "Play"
+}
+
+.game-detail-header {
+    font-family: 'Source Sans Pro';
+    display: flow;
+}
+
+.game-detail-info {
+    padding-bottom: 5px;
+}
